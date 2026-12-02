@@ -1,3 +1,7 @@
+# 2-Dec-2026
+- Added back BakaSU again built-in.
+- Don't try to install ksu with a patched LKM, it won't work (bootloop).
+
 # 20-Nov-2026
 - Is recommended clean flash. Dirty flash It can cause unexpected bugs.
 - Redesigned Spoofing Feature! Go to Settings -> System -> (Advanced) -> Spoofing
