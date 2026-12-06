@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1796569095,
+    "datetime": 1796577302,
     "files": [
       {
-        "filename": "AyakaUI_fogos-GAPPS-17.0-20261206-1459.zip",
+        "filename": "AyakaUI_fogos-GAPPS-17.0-20261206-1716.zip",
         "os_patch_level": "2026-11-01",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4261:154657,payload.bin:4261:2408993745,payload_properties.txt:2408998064:156,apex_info.pb:1999:1485,care_map.pb:3531:683,metadata:69:681,metadata.pb:818:1133",
-        "sha256": "42d0144aa053d77bc9c849e88fe8b4c166f8213fc69f2812ba9de6dc1f5c0d51",
-        "size": 2409001185,
-        "url": "https://ayakaui.vercel.app/d/seventeen/fogos/AyakaUI_fogos-GAPPS-17.0-20261206-1459.zip"
+        "ota_property_files": "payload_metadata.bin:4261:154657,payload.bin:4261:2408992575,payload_properties.txt:2408996894:156,apex_info.pb:1999:1485,care_map.pb:3531:683,metadata:69:681,metadata.pb:818:1133",
+        "sha256": "b65cc67cacb843e8541015fe343de28d9547b13b4cc2a625b1413a0b005aba30",
+        "size": 2409000015,
+        "url": "https://ayakaui.vercel.app/d/seventeen/fogos/AyakaUI_fogos-GAPPS-17.0-20261206-1716.zip"
       }
     ],
     "type": "ci",
