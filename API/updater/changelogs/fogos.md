@@ -1,4 +1,7 @@
-# 2-Dec-2026
+# 06-Dec-2026
+- Updated Updater and added changelog when a new update is available.
+
+# 02-Dec-2026
 - Added back BakaSU again built-in.
 - Don't try to install ksu with a patched LKM, it won't work (bootloop).
 
