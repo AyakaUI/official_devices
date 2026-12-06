@@ -1,5 +1,5 @@
 # 06-Dec-2026
-- Updated Updater and added changelog when a new update is available.
+- Redesigned Updater app.
 
 # 02-Dec-2026
 - Added back BakaSU again built-in.
