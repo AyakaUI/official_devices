@@ -1,5 +1,6 @@
 # 06-Dec-2026
-- Redesigned Updater app.
+- Rework UI Updater app.
+- Add installation reservation to prevent duplicate requests
 
 # 02-Dec-2026
 - Added back BakaSU again built-in.
