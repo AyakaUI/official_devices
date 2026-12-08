@@ -1,5 +1,6 @@
 # 08-Dec-2026 
 - Finally rework UI Updater with option disabled stream online updates.
+- Fixed Stream online Updates not downloading package from server
 
 # 06-Dec-2026
 - Rework UI Updater app.
