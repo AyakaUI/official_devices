@@ -1,3 +1,6 @@
+# 08-Dec-2026 
+- Finally rework UI Updater with option disabled stream online updates.
+
 # 06-Dec-2026
 - Rework UI Updater app.
 - Add installation reservation to prevent duplicate requests
