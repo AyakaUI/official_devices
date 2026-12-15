@@ -9,7 +9,7 @@
         "ota_property_files": "payload_metadata.bin:4051:172436,payload.bin:4051:2535561297,payload_properties.txt:2535565406:156,apex_info.pb:1978:1448,care_map.pb:3473:531,metadata:69:678,metadata.pb:815:1115",
         "sha256": "c5b0c4780a0c2b489ca28ea999e83512e23f7a7cdf8916e74dd1993697eff880",
         "size": 2535568527,
-        "url": "https://ayakaui.vercel.app/d/seventeen/bangkk/AyakaUI_bangkk-GAPPS-17.0-20260921-0104.zip"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/AyakaUI_bangkk-GAPPS-17.0-20260921-0104.zip"
       }
     ],
     "type": "ci",
@@ -17,11 +17,11 @@
     "additional_images": [
       {
         "name": "boot.img",
-        "url": "https://ayakaui.vercel.app/d/seventeen/bangkk/boot.img"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/boot.img"
       },
       {
         "name": "vendor_boot.img",
-        "url": "https://ayakaui.vercel.app/d/seventeen/bangkk/vendor_boot.img"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/vendor_boot.img"
       }
     ]
 

@@ -9,7 +9,7 @@
         "ota_property_files": "payload_metadata.bin:4261:154659,payload.bin:4261:2409508915,payload_properties.txt:2409513234:156,apex_info.pb:1999:1485,care_map.pb:3531:683,metadata:69:681,metadata.pb:818:1133",
         "sha256": "f084db11b9ce635ddc274c20ca76f4672515f9112ab21ecdcb93e34915b0f364",
         "size": 2409516355,
-        "url": "https://ayakaui.vercel.app/d/seventeen/fogos/AyakaUI_fogos-GAPPS-17.0-20261208-2218.zip"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/fogos/AyakaUI_fogos-GAPPS-17.0-20261208-2218.zip"
       }
     ],
     "type": "ci",
@@ -17,15 +17,15 @@
     "additional_images": [
       {
         "name": "boot.img",
-        "url": "https://ayakaui.vercel.app/d/seventeen/fogos/boot.img"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/fogos/boot.img"
       },
       {
         "name": "vendor_boot.img",
-        "url": "https://ayakaui.vercel.app/d/seventeen/fogos/vendor_boot.img"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/fogos/vendor_boot.img"
       },
       {
         "name": "dtbo.img",
-        "url": "https://ayakaui.vercel.app/d/seventeen/fogos/dtbo.img"
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/fogos/dtbo.img"
       }
     ]
 

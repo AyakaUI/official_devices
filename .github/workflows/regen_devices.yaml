@@ -35,17 +35,3 @@ jobs:
 
       - name: Wait for cache
         run: sleep 10
-
-      - name: Revalidate website
-        if: success()
-        env:
-          TOKEN: ${{ secrets.REVALIDATION_SECRET }}
-          BYPASS_TOKEN: ${{ secrets.CF_BYPASS_TOKEN }}
-
-        run: |
-          curl -X POST https://ayakaui.vercel.app/api/revalidate \
-            -H "Authorization: Bearer $TOKEN" \
-            -H "cf-bypass: $BYPASS_TOKEN" \
-            -H "Content-Type: application/json" \
-            -H "User-Agent: GitHub-Actions" \
-            -d '{"target":"all"}'
