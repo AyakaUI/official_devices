@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1796768239,
+    "datetime": 1798237867,
     "files": [
       {
-        "filename": "AyakaUI_fogos-GAPPS-17.0-20261208-2218.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "AyakaUI_fogos-GAPPS-17.2-20261225-2231.zip",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4261:154659,payload.bin:4261:2409508915,payload_properties.txt:2409513234:156,apex_info.pb:1999:1485,care_map.pb:3531:683,metadata:69:681,metadata.pb:818:1133",
-        "sha256": "f084db11b9ce635ddc274c20ca76f4672515f9112ab21ecdcb93e34915b0f364",
-        "size": 2409516355,
-        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/fogos/AyakaUI_fogos-GAPPS-17.0-20261208-2218.zip"
+        "ota_property_files": "payload_metadata.bin:4175:43385,payload.bin:4175:2634009604,payload_properties.txt:2634013837:155,apex_info.pb:1948:1488,care_map.pb:3483:645,metadata:69:673,metadata.pb:810:1090",
+        "sha256": "2da5e88efbd5f9d8f68320d6ca2877ae9b5963ad3f6742958458b7bc00cf925d",
+        "size": 2634016957,
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/fogos/AyakaUI_fogos-GAPPS-17.2-20261225-2231.zip"
       }
     ],
     "type": "ci",
