@@ -1,0 +1,15 @@
+name: Notify site
+
+on:
+  push:
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger site deploy
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: gh api repos/AyakaUI/ayakaui.github.io/dispatches -f event_type=official_devices_updated
