@@ -1,15 +1,15 @@
 [
   {
-    "datetime": 1789952592,
+    "datetime": 1798234518,
     "files": [
       {
-        "filename": "AyakaUI_bangkk-GAPPS-17.0-20260921-0104.zip",
-        "os_patch_level": "2026-09-01",
+        "filename": "AyakaUI_bangkk-GAPPS-17.2-20261225-2135.zip",
+        "os_patch_level": "2026-12-05",
         "os_sdk_level": 37,
-        "ota_property_files": "payload_metadata.bin:4051:172436,payload.bin:4051:2535561297,payload_properties.txt:2535565406:156,apex_info.pb:1978:1448,care_map.pb:3473:531,metadata:69:678,metadata.pb:815:1115",
-        "sha256": "c5b0c4780a0c2b489ca28ea999e83512e23f7a7cdf8916e74dd1993697eff880",
-        "size": 2535568527,
-        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/AyakaUI_bangkk-GAPPS-17.0-20260921-0104.zip"
+        "ota_property_files": "payload_metadata.bin:4228:41195,payload.bin:4228:2515427706,payload_properties.txt:2515431992:155,apex_info.pb:1982:1488,care_map.pb:3517:664,metadata:69:678,metadata.pb:815:1119",
+        "sha256": "2a536ed58ad0f33fd3ed95de0b02ebdf5473d3b57e2b5df5a251040d8aeced33",
+        "size": 2515435112,
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/AyakaUI_bangkk-GAPPS-17.2-20261225-2135.zip"
       }
     ],
     "type": "ci",
@@ -22,6 +22,10 @@
       {
         "name": "vendor_boot.img",
         "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/vendor_boot.img"
+      },
+      {
+        "name": "dtbo.img",
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/bangkk/dtbo.img"
       }
     ]
 
