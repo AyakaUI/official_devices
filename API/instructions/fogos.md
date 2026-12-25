@@ -11,11 +11,11 @@
 ### Warning: dtbo is mandatory flashing for boot recovery!
 
 
-# Dirty Flash
+## Dirty Flash
 - 1 sideload + Ayaka*.zip
 - 2 reboot system.
 
-# Ota Updater 
+## Ota Updater 
 - 1 Install from Updater 
 - 2 Reboot.
 - 3 Done.
