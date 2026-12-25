@@ -1,3 +1,6 @@
+# 25-Dec-2026
+- Initial Release Android 17 QPR2.
+
 # 20-Set-2026
 - New Update!
 
