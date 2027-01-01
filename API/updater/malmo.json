@@ -1,0 +1,41 @@
+[
+  {
+    "datetime": 1798492082,
+    "files": [
+      {
+        "filename": "AyakaUI_malmo-GAPPS-17.2-20261228-2108.zip",
+        "os_patch_level": "2026-12-05",
+        "os_sdk_level": 37,
+        "ota_property_files": "payload_metadata.bin:4350:47251,payload.bin:4350:2675686884,payload_properties.txt:2675691292:155,apex_info.pb:2000:1518,care_map.pb:3565:738,metadata:69:665,metadata.pb:802:1150",
+        "sha256": "af06bdc6542394b0ecb5b09a92b9855b5547d24cbe1b146c5aacd23594307730",
+        "size": 2675694412,
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/malmo/AyakaUI_malmo-GAPPS-17.2-20261228-2108.zip"
+      }
+    ],
+    "type": "ci",
+    "version": "17.2",
+    "additional_images": [
+      {
+        "name": "boot.img",
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/malmo/boot.img"
+      },
+      {
+        "name": "vendor_boot.img",
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/malmo/vendor_boot.img"
+      },
+      {
+        "name": "dtbo.img",
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/malmo/dtbo.img"
+      },
+      {
+        "name": "recovery.img",
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/malmo/recovery.img"
+      },
+      {
+        "name": "init_boot.img",
+        "url": "https://ayakaui-download-proxy.ayakaui.workers.dev/d/seventeen/malmo/init_boot.img"
+      }
+    ]
+
+  }
+]
