@@ -23,18 +23,6 @@
             "last_updated": 1798237867,
             "version": "17.2",
             "release": "monthly"
-        },
-        {
-            "codename": "malmo",
-            "codename_alt": "malmo",
-            "vendor": "Motorola",
-            "model": "Motorola Moto G85 5G",
-            "maintainer_name": "Akari",
-            "frame": null,
-            "active": true,
-            "last_updated": 1798492082,
-            "version": "17.2",
-            "release": "monthly"
         }
     ]
 }
