@@ -1,0 +1,20 @@
+{
+    "maintainer": [
+        {
+            "display_name": "Akari",
+            "telegram": "whyakari",
+            "github": "whyakari"
+        }
+    ],
+    "model": "Motorola Moto G85 5G",
+    "vendor": "Motorola",
+    "codename": "malmo",
+    "codename_alt": "malmo",
+    "active": true,
+    "version": "seventeen-qpr2",
+    "release": "monthly",
+    "last_updated": "",
+    "download_link": "",
+    "archive": "",
+    "xda": null
+}
