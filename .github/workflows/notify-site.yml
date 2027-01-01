@@ -2,11 +2,15 @@ name: Notify site
 
 on:
   push:
+  workflow_run:
+    workflows: ["Update AyakaUI devices and list"]
+    types: [completed]
 
 permissions: {}
 
 jobs:
   notify:
+    if: github.event_name == 'push' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Trigger site deploy
